@@ -8,13 +8,16 @@ declare interface RouteInfo {
     class: string;
 }
 export const ROUTES: RouteInfo[] = [
-    { path: '/dashboard', title: 'Dashboard',  icon: 'ni-tv-2 text-primary', class: '' },
-    { path: '/icons', title: 'Icons',  icon:'ni-planet text-blue', class: '' },
-    { path: '/maps', title: 'Maps',  icon:'ni-pin-3 text-orange', class: '' },
-    { path: '/user-profile', title: 'User profile',  icon:'ni-single-02 text-yellow', class: '' },
-    { path: '/tables', title: 'Tables',  icon:'ni-bullet-list-67 text-red', class: '' },
-    { path: '/login', title: 'Login',  icon:'ni-key-25 text-info', class: '' },
-    { path: '/register', title: 'Register',  icon:'ni-circle-08 text-pink', class: '' }
+  { path: '/dashboard',    title: 'Dashboard',      icon: 'ni ni-tv-2 text-primary',           class: '' },
+  { path: '/construction', title: 'Obras',          icon: 'ni ni-bullet-list-67 text-success',  class: '' },
+  { path: '/machinery',    title: 'Maquinaria',     icon: 'ni ni-settings-gear-65 text-blue',   class: '' },
+  { path: '/operario',     title: 'Operarios',      icon: 'ni ni-single-02 text-yellow',        class: '' },
+  { path: '/service',      title: 'Servicios',      icon: 'ni ni-calendar-grid-58 text-info',   class: '' },
+  { path: '/maintenance',  title: 'Mantenimiento',  icon: 'ni ni-support-16 text-orange',       class: '' },
+  { path: '/gps',          title: 'GPS Maquinaria', icon: 'ni ni-pin-3 text-red',               class: '' },
+  { path: '/chats',        title: 'Chats',          icon: 'ni ni-bell-55 text-warning',         class: '' },
+  { path: '/novelty',      title: 'Novedades',      icon: 'ni ni-planet text-orange',           class: '' },
+  { path: '/factura',      title: 'Facturas',       icon: 'fas fa-file-alt text-success',       class: '' },
 ];
 
 @Component({
