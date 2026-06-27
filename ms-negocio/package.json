@@ -25,7 +25,6 @@
     "@adonisjs/lucid": "^18.4.2",
     "@adonisjs/repl": "^3.1.11",
     "axios": "^1.8.4",
-    "ms-cinema": "file:",
     "mysql2": "^3.14.0",
     "proxy-addr": "^2.0.7",
     "reflect-metadata": "^0.2.2",
