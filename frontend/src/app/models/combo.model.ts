@@ -1,9 +1,9 @@
-import { Construccion } from "./construction.model";
+import { Construction } from "./construction.model";
 
 export class Combo {
     id?: number;
     servicio_id?: number;
-    construcciones?: Construccion[];
+    construcciones?: Construction[];
     creadoEn?: Date;
     actualizadoEn?: Date;
 }

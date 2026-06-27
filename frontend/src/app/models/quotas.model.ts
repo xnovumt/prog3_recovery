@@ -1,5 +1,5 @@
+import { Service } from "./service.model";
 import { Factura } from "./bill.model";
-import { Servicio } from "./service.model";
 
 export class Quotas {
     id?: number;
@@ -10,8 +10,8 @@ export class Quotas {
     payment_reference?: string;
     expiration_date?: Date;
     paid?: boolean;
-    factura?: Factura
-    service?: Servicio;
+    factura?: Factura;
+    service?: Service;
     createdAt?: Date;
     updatedAt?: Date;
 }

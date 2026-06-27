@@ -1,13 +1,13 @@
-import { Departamento } from "./department.model";
+import { Department } from "./department.model";
 import { Ruler } from "./ruler.model";
 
-export class GobernanteDepartamento {
+export class DepartmentRuler {
     id?: number;
     fecha_inicio?: Date;
     fecha_fin?: Date;
     gobernante_id?: Ruler;
-    departamento_id?: Departamento;
-    departamento?: Departamento;
+    departamento_id?: Department;
+    departamento?: Department;
     gobernante?: Ruler;
     creadoEn?: Date;
     actualizadoEn?: Date;

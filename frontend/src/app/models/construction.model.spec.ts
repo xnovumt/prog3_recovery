@@ -1,7 +1,7 @@
-import { Construccion } from './construction.model';
+import { Construction } from './construction.model';
 
 describe('Construction', () => {
   it('should create an instance', () => {
-    expect(new Construccion()).toBeTruthy();
+    expect(new Construction()).toBeTruthy();
   });
 });

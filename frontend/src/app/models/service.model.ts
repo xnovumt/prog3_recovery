@@ -1,8 +1,7 @@
 import { Combo } from "./combo.model";
-import { Evidence } from "./evidence.model";
 import { Quotas } from "./quotas.model";
 
-export class Servicio {
+export class Service {
     id?: number;
     costo?: number;
     fecha_inicio?: Date;
@@ -13,7 +12,6 @@ export class Servicio {
     ubicacion?: string;
     resumen?: string;
     quota?: Quotas[];
-    evidence?: Evidence[];
     combo?: Combo;
     createdAt?: Date;
     updatedAt?: Date;

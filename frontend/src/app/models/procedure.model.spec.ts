@@ -1,7 +1,7 @@
-import { Procedimiento } from './procedure.model';
+import { Procedure } from './procedure.model';
 
 describe('Procedure', () => {
   it('should create an instance', () => {
-    expect(new Procedimiento()).toBeTruthy();
+    expect(new Procedure()).toBeTruthy();
   });
 });

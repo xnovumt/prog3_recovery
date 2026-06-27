@@ -1,6 +1,6 @@
 import { Operario } from "./operator.model";
 
-export class Especialidad {
+export class Speciality {
     id?: number;
     nombre?: string;
     operarios?: Operario[];

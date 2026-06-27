@@ -1,6 +1,6 @@
 import { Municipality } from "./municipality.model";
 
-export class Construccion {
+export class Construction {
     id?: number;
     nombre?: string;
     paquete_id: number;

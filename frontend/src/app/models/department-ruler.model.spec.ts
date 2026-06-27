@@ -1,7 +1,7 @@
-import { GobernanteDepartamento } from './department-ruler.model';
+import { DepartmentRuler } from './department-ruler.model';
 
 describe('DepartmentRuler', () => {
   it('should create an instance', () => {
-    expect(new GobernanteDepartamento()).toBeTruthy();
+    expect(new DepartmentRuler()).toBeTruthy();
   });
 });

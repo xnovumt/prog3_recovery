@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
-import { Servicio } from 'src/app/models/service.model';
+import { Service } from 'src/app/models/service.model';
 import { ServicioService } from 'src/app/services/serviceService/service.service';
 import Swal from 'sweetalert2';
 
@@ -12,7 +12,7 @@ import Swal from 'sweetalert2';
 export class ManageComponent implements OnInit {
 
   mode: number; //1->View, 2->Create, 3-> Update
-  servicio: Servicio;
+  servicio: Service;
 
   constructor(private activateRoute: ActivatedRoute,
     private someServicio: ServicioService,

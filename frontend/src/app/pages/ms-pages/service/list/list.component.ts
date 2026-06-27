@@ -1,7 +1,7 @@
 // service/list/list.component.ts
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-import { Servicio } from 'src/app/models/service.model';
+import { Service } from 'src/app/models/service.model';
 import { ServicioService } from 'src/app/services/serviceService/service.service';
 // import { Router } from '@angular/router'; // Import Router if you need navigation
 
@@ -12,7 +12,7 @@ import { ServicioService } from 'src/app/services/serviceService/service.service
 })
 export class ListServiceComponent implements OnInit {
 
-  services: Servicio[]; // Array to store services
+  services: Service[]; // Array to store services
 
   // Inject the service and Router (if needed)
   constructor(private servicioService: ServicioService, private router: Router) { }

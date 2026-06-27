@@ -1,10 +1,10 @@
-import { Mantenimiento } from "./maintenance.model";
+import { Maintenance } from "./maintenance.model";
 
-export class Procedimiento {
+export class Procedure {
     id?: number;
     nombre?: string;
     descripcion?: string;
-    mantenimientos?: Mantenimiento[];
+    mantenimientos?: Maintenance[];
     creadoEn?: Date;
     actualizadoEn?: Date;
 }
